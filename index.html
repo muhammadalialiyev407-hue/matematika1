@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MATEMATIKA PRO | Interaktiv kurslar galereyasi</title>
+<style>
+:root{--bg:#f5f7ff;--white:#fff;--ink:#172033;--muted:#68738a;--blue:#5367ed;--blue2:#394bd0;--mint:#16b8a6;--line:#e5e9f5;--shadow:0 18px 45px #26366e19;--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,"Segoe UI",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6}a{text-decoration:none;color:inherit}button{font:inherit}
+header{position:sticky;top:0;z-index:10;background:#ffffffed;backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}nav{max-width:1120px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:900}.logo{width:42px;height:42px;display:grid;place-items:center;background:var(--blue);color:white;border-radius:14px;font-size:25px}.brand small{display:block;color:var(--muted);font-size:9px;letter-spacing:2px}.links{display:flex;gap:22px;font-size:14px;font-weight:700;color:#46516a}.links a:hover{color:var(--blue)}.navbtn,.primary{background:var(--blue);color:white;padding:11px 17px;border-radius:12px;font-weight:800;transition:.25s}.navbtn:hover,.primary:hover{background:var(--blue2);transform:translateY(-3px)}
+.hero{padding:75px 22px;background:linear-gradient(120deg,#edf0ff,#f9fbff 55%,#e7fbf8);overflow:hidden}.hero-inner{max-width:1120px;margin:auto;display:grid;grid-template-columns:1.1fr .9fr;gap:35px;align-items:center}.eyebrow{display:inline-block;padding:6px 12px;border-radius:30px;background:#e0e5ff;color:var(--blue2);font-size:12px;font-weight:850;letter-spacing:1px}.hero h1{font-size:clamp(38px,5vw,61px);line-height:1.08;letter-spacing:-2px;margin:18px 0}.hero h1 span{color:var(--blue)}.hero p{color:var(--muted);font-size:17px;max-width:590px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:25px}.secondary{padding:11px 17px;background:white;border:1px solid var(--line);border-radius:12px;font-weight:800}.art{position:relative;display:grid;place-items:center;min-height:290px}.board{width:100%;max-width:420px;background:white;border-radius:28px;box-shadow:var(--shadow);padding:18px;transform:rotate(2deg);animation:float 5s ease-in-out infinite}.board svg{width:100%;display:block}.bubble{position:absolute;width:58px;height:58px;border-radius:18px;background:var(--mint);color:white;display:grid;place-items:center;font-size:26px;font-weight:900;box-shadow:var(--shadow);animation:bob 3s ease-in-out infinite}.bubble.b1{right:0;top:0}.bubble.b2{left:0;bottom:0;background:#ffb44d;animation-delay:.8s}
+.stats{max-width:950px;margin:-20px auto 0;padding:0 20px;display:grid;grid-template-columns:repeat(3,1fr);gap:13px;position:relative}.stat{background:white;border:1px solid var(--line);border-radius:16px;text-align:center;padding:16px;box-shadow:0 8px 22px #26366e0c}.stat strong{display:block;color:var(--blue);font-size:24px}.stat span{font-size:13px;color:var(--muted)}
+section.content{max-width:1120px;margin:auto;padding:72px 22px}.heading{text-align:center;max-width:680px;margin:0 auto 28px}.heading h2{font-size:clamp(29px,4vw,40px);margin:10px 0;letter-spacing:-1px}.heading p{color:var(--muted);margin:0}.filters{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin-bottom:25px}.filter{border:1px solid var(--line);background:white;color:#59647a;padding:9px 16px;border-radius:30px;cursor:pointer;font-weight:750;transition:.2s}.filter:hover,.filter.active{background:var(--blue);border-color:var(--blue);color:white;transform:translateY(-2px)}.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:21px}.card{overflow:hidden;background:white;border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 8px 25px #26366e0d;transition:transform .35s,box-shadow .35s,border-color .35s;animation:enter .7s both}.card:nth-child(2){animation-delay:.12s}.card:nth-child(3){animation-delay:.24s}.card:hover{transform:translateY(-9px);box-shadow:var(--shadow);border-color:#cbd2ff}.visual{height:180px;display:grid;place-items:center;position:relative;overflow:hidden;background:linear-gradient(135deg,#e9edff,#f5f7ff)}.card:nth-child(2) .visual{background:linear-gradient(135deg,#ddf8f3,#f0fffb)}.card:nth-child(3) .visual{background:linear-gradient(135deg,#fff0d9,#fff9ee)}.visual:after{content:"";position:absolute;width:155px;height:155px;border:1px dashed #5367ed55;border-radius:50%;animation:spin 18s linear infinite}.visual svg{width:145px;height:125px;z-index:1;transition:transform .4s}.card:hover .visual svg{transform:scale(1.13) rotate(-4deg)}.body{padding:20px}.tag{display:inline-block;padding:4px 10px;border-radius:20px;background:#edf0ff;color:var(--blue2);font-size:11px;font-weight:850}.body h3{margin:11px 0 6px;font-size:20px}.body p{margin:0;color:var(--muted);font-size:14px}.bottom{display:flex;justify-content:space-between;align-items:center;border-top:1px solid var(--line);margin-top:17px;padding-top:13px;font-size:13px;font-weight:800}.bottom a{color:var(--blue)}
+.features{background:white;border-block:1px solid var(--line)}.feature-grid{max-width:1120px;margin:auto;padding:60px 22px;display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.feature{padding:22px;border-radius:18px;background:#f8f9ff;transition:.3s}.feature:hover{transform:translateY(-6px);background:#eef1ff}.feature-icon{width:46px;height:46px;display:grid;place-items:center;border-radius:14px;background:var(--blue);color:white;font-size:22px}.feature h3{margin:12px 0 4px}.feature p{margin:0;color:var(--muted);font-size:14px}.cta{max-width:1076px;margin:65px auto;padding:0 22px}.cta-box{padding:38px;border-radius:26px;background:linear-gradient(120deg,#465be0,#6879f5);color:white;display:flex;align-items:center;justify-content:space-between;gap:20px;overflow:hidden}.cta-box h2{margin:0 0 5px}.cta-box p{margin:0;color:#e2e6ff}.cta-box a{background:white;color:var(--blue2);padding:12px 17px;border-radius:12px;font-weight:850;white-space:nowrap;transition:.25s}.cta-box a:hover{transform:scale(1.05)}footer{text-align:center;background:white;border-top:1px solid var(--line);padding:24px;color:var(--muted);font-size:13px}
+@keyframes float{0%,100%{transform:translateY(0) rotate(2deg)}50%{transform:translateY(-12px) rotate(-1deg)}}@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px) rotate(7deg)}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes enter{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:800px){.hero-inner{grid-template-columns:1fr}.gallery{grid-template-columns:repeat(2,1fr)}.links{display:none}}@media(max-width:560px){.gallery,.feature-grid,.stats{grid-template-columns:1fr}.stats{margin-top:15px}.hero{padding:52px 20px}.cta-box{align-items:flex-start;flex-direction:column}.content{padding-block:52px!important}}@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+
+/* Qo'shimcha interaktiv funksiyalar */
+.nav-actions{display:flex;align-items:center;gap:9px}
+.nav-login,.nav-register,.action-btn{border:0;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px}
+.nav-login{padding:10px 14px;border:1px solid var(--line);background:#fff;border-radius:11px;font-weight:800;color:var(--ink)}
+.nav-register{padding:11px 15px;background:var(--blue);color:#fff;border-radius:11px;font-weight:800}
+.nav-login:hover,.nav-register:hover,.action-btn:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.video-section{background:#fff;border-block:1px solid var(--line)}
+.video-wrap{max-width:1120px;margin:auto;padding:68px 22px}
+.video-layout{display:grid;grid-template-columns:1.35fr .65fr;gap:25px;align-items:center}
+.video-frame{position:relative;overflow:hidden;border-radius:22px;background:#10172a;box-shadow:var(--shadow);aspect-ratio:16/9}
+.video-frame iframe{width:100%;height:100%;border:0;position:absolute;inset:0}
+.video-info{padding:8px 0}
+.video-info h2{font-size:clamp(25px,3vw,34px);line-height:1.2;margin:10px 0}
+.video-info p{color:var(--muted)}
+.video-label{display:inline-block;background:#e9edff;color:var(--blue2);font-weight:850;font-size:11px;padding:6px 10px;border-radius:20px;letter-spacing:.6px}
+.video-link{display:inline-flex;margin-top:9px;padding:11px 15px;border-radius:11px;background:var(--blue);color:#fff;font-weight:800}
+.card-detail{border:0;background:transparent;color:var(--blue);font-weight:850;cursor:pointer;padding:0}
+.modal-backdrop{position:fixed;inset:0;z-index:100;background:#11182dcc;display:none;align-items:center;justify-content:center;padding:18px}
+.modal-backdrop.open{display:flex}
+.modal{width:min(100%,510px);max-height:90vh;overflow:auto;background:#fff;border-radius:22px;padding:26px;box-shadow:0 25px 80px #0004;position:relative;animation:enter .25s both}
+.modal h2{margin:0 35px 8px 0;font-size:25px}
+.modal p{color:var(--muted)}
+.modal-close{position:absolute;right:17px;top:15px;width:36px;height:36px;border:0;border-radius:10px;background:#f0f2fa;cursor:pointer;font-size:22px}
+.form-field{display:grid;gap:6px;margin:13px 0}
+.form-field label{font-weight:750;font-size:13px}
+.form-field input,.form-field select{width:100%;padding:12px 13px;border:1px solid #dfe4f1;border-radius:11px;font:inherit;outline:none}
+.form-field input:focus,.form-field select:focus{border-color:var(--blue);box-shadow:0 0 0 3px #5367ed20}
+.form-submit{width:100%;padding:13px;border:0;border-radius:11px;background:var(--blue);color:white;font-weight:850;cursor:pointer;margin-top:8px}
+.form-message{display:none;margin-top:13px;padding:12px;border-radius:11px;background:#e9faf5;color:#087968;font-weight:700;font-size:14px}
+.modal-note{font-size:12px;color:var(--muted)}
+body.modal-open{overflow:hidden}
+@media(max-width:850px){.video-layout{grid-template-columns:1fr}.nav-actions .nav-login{display:none}}
+@media(max-width:560px){.nav-register{font-size:12px;padding:9px 10px}.video-wrap{padding:52px 20px}.modal{padding:22px}}
+
+</style>
+</head>
+<body>
+<header><nav><a class="brand" href="#home"><span class="logo">∑</span><span>MATEMATIKA PRO<small>ONLINE ACADEMY</small></span></a><div class="links"><a href="#courses">Kurslar</a><a href="#video">Video darslar</a><a href="#features">Afzalliklar</a><a href="#about">Aloqa</a></div><div class="nav-actions"><button class="nav-login" type="button" data-open="login">Kirish</button><button class="nav-register" type="button" data-open="register">Ro‘yxatdan o‘tish ↗</button></div></nav></header>
+<main>
+<section class="hero" id="home"><div class="hero-inner"><div><span class="eyebrow">● BILIM SARI ISHONCHLI QADAM</span><h1>Matematikani <span>osonroq</span> o‘rganing!</h1><p>MATEMATIKA PRO — matematika va geometriyani tushunarli darslar, amaliy mashqlar va interaktiv materiallar orqali o‘rganish uchun onlayn ta’lim platformasi.</p><div class="actions"><a class="primary" href="#courses">Kurslarni ko‘rish →</a><a class="secondary" href="#about">Batafsil ma’lumot</a></div></div><div class="art"><div class="board"><svg viewBox="0 0 420 280" fill="none"><rect width="420" height="280" rx="20" fill="#F9FAFF"/><path d="M55 225H365M90 250V35" stroke="#D9DFF7" stroke-width="2"/><path d="M90 225 330 55M90 225H330V55" stroke="#5367ED" stroke-width="4" stroke-linecap="round"/><path d="M90 205V225H110" stroke="#FFB44D" stroke-width="3"/><path d="M90 225 330 225 330 55" stroke="#16B8A6" stroke-width="3"/><text x="170" y="105" fill="#5367ED" font-size="24" font-weight="bold">y = kx + b</text><text x="190" y="265" fill="#68738A" font-size="15">x</text><text x="70" y="42" fill="#68738A" font-size="15">y</text><text x="230" y="205" fill="#16A895" font-size="19" font-weight="bold">90°</text></svg></div><div class="bubble b1">△</div><div class="bubble b2">π</div></div></div></section>
+<div class="stats"><div class="stat"><strong>3+</strong><span>O‘quv yo‘nalishlari</span></div><div class="stat"><strong>24/7</strong><span>Mustaqil ta’lim imkoniyati</span></div><div class="stat"><strong>100%</strong><span>Amaliy mashqlarga e’tibor</span></div></div>
+<section class="content" id="courses"><div class="heading"><span class="eyebrow">O‘QUV DASTURLARIMIZ</span><h2>Interaktiv kurslar galereyasi</h2><p>Kurs kartochkalari ustiga sichqonchani olib boring — SVG tasvirlar va hover effektlari harakatlanadi.</p></div><div class="filters"><button class="filter active" data-filter="all">Barchasi</button><button class="filter" data-filter="math">Matematika</button><button class="filter" data-filter="geometry">Geometriya</button><button class="filter" data-filter="exam">Imtihon</button></div><div class="gallery">
+<article class="card" data-category="math"><div class="visual"><svg viewBox="0 0 160 130" fill="none"><rect x="20" y="14" width="120" height="102" rx="17" fill="white" stroke="#DCE2FF" stroke-width="2"/><path d="M48 43H112M80 27V59M48 83H112M80 67V99" stroke="#5367ED" stroke-width="6" stroke-linecap="round"/><text x="62" y="77" fill="#172033" font-size="19" font-weight="bold">x²</text><circle cx="48" cy="43" r="5" fill="#FFB44D"/></svg></div><div class="body"><span class="tag">MATEMATIKA</span><h3>Algebra asoslari</h3><p>Tenglamalar, tengsizliklar, funksiyalar va algebraik ifodalarni bosqichma-bosqich o‘rganing.</p><div class="bottom"><span>Asosiy kurs</span><button class="card-detail" type="button" data-course="algebra">Batafsil ↗</button></div></div></article>
+<article class="card" data-category="geometry"><div class="visual"><svg viewBox="0 0 160 130" fill="none"><path d="M80 15 143 111H17L80 15Z" fill="white" stroke="#16B8A6" stroke-width="5" stroke-linejoin="round"/><path d="M80 15V111M80 111 112 63" stroke="#5367ED" stroke-width="3" stroke-dasharray="6 5"/><path d="M80 98H94V111" stroke="#FFB44D" stroke-width="3"/><circle cx="80" cy="15" r="5" fill="#FFB44D"/></svg></div><div class="body"><span class="tag">GEOMETRIYA</span><h3>Geometriya olami</h3><p>Uchburchaklar, aylana, ko‘pburchaklar, yuzalar va hajmlarni chizmalar bilan tushuning.</p><div class="bottom"><span>Vizual darslar</span><button class="card-detail" type="button" data-course="geometry">Batafsil ↗</button></div></div></article>
+<article class="card" data-category="exam"><div class="visual"><svg viewBox="0 0 160 130" fill="none"><rect x="35" y="12" width="90" height="106" rx="13" fill="white" stroke="#FFD99F" stroke-width="3"/><path d="M54 39H106M54 60H106M54 81H89" stroke="#D8DDF0" stroke-width="4" stroke-linecap="round"/><path d="m52 59 6 6 11-13m-17 34 6 6 11-13" stroke="#16B8A6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="108" cy="91" r="18" fill="#5367ED"/><path d="m100 91 6 6 11-13" stroke="white" stroke-width="3.5" stroke-linecap="round"/></svg></div><div class="body"><span class="tag">IMTIHON</span><h3>Test va imtihonga tayyorgarlik</h3><p>Mavzulashtirilgan testlar, vaqt bilan ishlash va xatolar ustida ishlash mashqlari.</p><div class="bottom"><span>Amaliy mashqlar</span><button class="card-detail" type="button" data-course="exam">Batafsil ↗</button></div></div></article>
+</div></section>
+
+<section class="video-section" id="video">
+  <div class="video-wrap">
+    <div class="heading">
+      <span class="eyebrow">VIDEO DARSLAR</span>
+      <h2>Ko‘rib o‘rganing, mashq qilib mustahkamlang</h2>
+      <p>Algebra bo‘yicha o‘zbek tilidagi videodarsni shu sahifaning o‘zida tomosha qiling.</p>
+    </div>
+    <div class="video-layout">
+      <div class="video-frame">
+        <iframe
+          src="https://www.youtube-nocookie.com/embed/tLSSZvXA7Y0?rel=0"
+          title="Khan Academy Uzbek — Qavsli tenglamalar"
+          loading="lazy"
+          referrerpolicy="strict-origin-when-cross-origin"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+          allowfullscreen></iframe>
+      </div>
+      <div class="video-info">
+        <span class="video-label">ALGEBRA · VIDEO DARS</span>
+        <h2>Qavsli tenglamalarni yechish</h2>
+        <p>Videodars Khan Academy Uzbek kanalidan. Darsda qavslarni ochish va tenglamani bosqichma-bosqich yechish usuli tushuntiriladi.</p>
+        <a class="video-link" href="https://www.youtube.com/watch?v=tLSSZvXA7Y0" target="_blank" rel="noopener">YouTube’da ochish ↗</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="features" id="features"><div class="feature-grid"><div class="feature"><div class="feature-icon">▣</div><h3>Qulay ta’lim</h3><p>Kompyuter, planshet yoki telefondan foydalanib o‘rganish imkoniyati.</p></div><div class="feature"><div class="feature-icon">★</div><h3>Amaliy yondashuv</h3><p>Nazariy bilimlarni masala va misollar orqali mustahkamlash.</p></div><div class="feature"><div class="feature-icon">✣</div><h3>Interaktiv dizayn</h3><p>SVG grafika, CSS animatsiyalari va qulay navigatsiya.</p></div></div></section>
+<section class="cta" id="about"><div class="cta-box"><div><h2>Bilimingizni bugun rivojlantiring!</h2><p>MATEMATIKA PRO bilan matematikani tushunib o‘rganing.</p></div><button class="nav-register" type="button" data-open="register">Kursga yozilish ↗</button></div></section>
+</main><footer>© 2026 MATEMATIKA PRO Online Academy. Barcha huquqlar himoyalangan.</footer>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" type="button" aria-label="Yopish" id="modalClose">×</button>
+    <div id="modalContent"></div>
+  </div>
+</div>
+
+<script>
+// Kurs kartochkalarini kategoriya bo‘yicha filtrlash
+const buttons=document.querySelectorAll('.filter');const cards=document.querySelectorAll('.card');
+buttons.forEach(button=>button.addEventListener('click',()=>{const value=button.dataset.filter;buttons.forEach(b=>b.classList.remove('active'));button.classList.add('active');cards.forEach(card=>{const show=value==='all'||card.dataset.category===value;card.hidden=!show;if(show){card.style.animation='none';void card.offsetWidth;card.style.animation='enter .45s both';}})}));
+
+// Modal oynalar: kurs tafsilotlari, kirish va ro'yxatdan o'tish.
+const modalBackdrop = document.getElementById('modalBackdrop');
+const modalContent = document.getElementById('modalContent');
+const modalClose = document.getElementById('modalClose');
+
+const courseInfo = {
+  algebra: {
+    title: 'Algebra asoslari',
+    text: 'Kursda algebraik ifodalar, chiziqli tenglamalar, tengsizliklar va funksiyalar o‘rganiladi.',
+    topics: ['Algebraik ifodalar', 'Qavslarni ochish va soddalashtirish', 'Chiziqli tenglamalar', 'Funksiya va grafiklar']
+  },
+  geometry: {
+    title: 'Geometriya olami',
+    text: 'Geometrik shakllar, ularning xossalari va hisoblash formulalarini chizmalar orqali o‘rganing.',
+    topics: ['Uchburchaklar', 'Aylana va doira', 'Yuza va perimetr', 'Hajm va fazoviy jismlar']
+  },
+  exam: {
+    title: 'Test va imtihonga tayyorgarlik',
+    text: 'Mavzulashtirilgan savollar orqali bilimni tekshiring va xatolar ustida ishlang.',
+    topics: ['Mavzuli testlar', 'Vaqtni boshqarish', 'Xatolar tahlili', 'Takrorlash rejasi']
+  }
+};
+
+function openModal(content) {
+  modalContent.innerHTML = content;
+  modalBackdrop.classList.add('open');
+  document.body.classList.add('modal-open');
+}
+function closeModal() {
+  modalBackdrop.classList.remove('open');
+  document.body.classList.remove('modal-open');
+}
+modalClose.addEventListener('click', closeModal);
+modalBackdrop.addEventListener('click', (event) => {
+  if (event.target === modalBackdrop) closeModal();
+});
+document.addEventListener('keydown', (event) => {
+  if (event.key === 'Escape') closeModal();
+});
+
+document.querySelectorAll('[data-course]').forEach((button) => {
+  button.addEventListener('click', () => {
+    const item = courseInfo[button.dataset.course];
+    if (!item) return;
+    const topics = item.topics.map(topic => `<li>${topic}</li>`).join('');
+    openModal(`<h2 id="modalTitle">${item.title}</h2><p>${item.text}</p><strong>Kurs mavzulari:</strong><ul>${topics}</ul><button class="form-submit" type="button" data-modal-enroll>Ushbu kursga yozilish</button>`);
+    modalContent.querySelector('[data-modal-enroll]').addEventListener('click', showRegister);
+  });
+});
+
+function showRegister() {
+  openModal(`<h2 id="modalTitle">Kursga ro‘yxatdan o‘tish</h2>
+    <p>Ma’lumotlaringizni kiriting. Bu demo shakl — yuborilgan ma’lumotlar serverga saqlanmaydi.</p>
+    <form id="registerForm">
+      <div class="form-field"><label for="regName">Ism-familiya</label><input id="regName" name="name" required placeholder="Masalan, Ali Valiyev"></div>
+      <div class="form-field"><label for="regPhone">Telefon raqam</label><input id="regPhone" name="phone" type="tel" required pattern="[+0-9 ()-]{9,20}" placeholder="+998 90 123 45 67"></div>
+      <div class="form-field"><label for="regCourse">Kursni tanlang</label><select id="regCourse" name="course"><option>Algebra asoslari</option><option>Geometriya olami</option><option>Test va imtihonga tayyorgarlik</option></select></div>
+      <button class="form-submit" type="submit">Arizani yuborish</button>
+      <div class="form-message" id="registerMessage" role="status">Rahmat! Demo arizangiz tekshirildi. Haqiqiy qabul uchun saytga backend yoki Google Forms ulash kerak.</div>
+    </form>`);
+  document.getElementById('registerForm').addEventListener('submit', (event) => {
+    event.preventDefault();
+    if (!event.currentTarget.reportValidity()) return;
+    document.getElementById('registerMessage').style.display = 'block';
+  });
+}
+
+function showLogin() {
+  openModal(`<h2 id="modalTitle">Shaxsiy kabinetga kirish</h2>
+    <p>Bu portfolio loyihasidagi namoyish oynasi. Haqiqiy foydalanuvchi akkauntlari uchun server autentifikatsiyasi kerak.</p>
+    <form id="loginForm">
+      <div class="form-field"><label for="loginEmail">Elektron pochta</label><input id="loginEmail" type="email" required placeholder="name@example.com"></div>
+      <div class="form-field"><label for="loginPassword">Parol</label><input id="loginPassword" type="password" required minlength="4" placeholder="Parolingiz"></div>
+      <button class="form-submit" type="submit">Kirish</button>
+      <div class="form-message" id="loginMessage" role="status">Demo tekshiruvi bajarildi. Haqiqiy kirish tizimi hali ulanmagan.</div>
+    </form>`);
+  document.getElementById('loginForm').addEventListener('submit', (event) => {
+    event.preventDefault();
+    if (!event.currentTarget.reportValidity()) return;
+    document.getElementById('loginMessage').style.display = 'block';
+  });
+}
+document.querySelectorAll('[data-open="register"]').forEach(button => button.addEventListener('click', showRegister));
+document.querySelectorAll('[data-open="login"]').forEach(button => button.addEventListener('click', showLogin));
+
+</script>
+</body></html>
